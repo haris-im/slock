@@ -1,0 +1,2 @@
+SET OWNER TO ROOT
+ADD u+s to slock
